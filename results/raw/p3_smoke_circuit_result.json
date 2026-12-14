@@ -1,5 +1,5 @@
 {
-  "experiment_id": "P0_mech_20261011_greedy_ablation_0",
+  "experiment_id": "P0_mech_20261213_greedy_ablation_0",
   "source_attack_ids": [
     "fixture_adv_input_seed42"
   ],
@@ -26,10 +26,10 @@
   "search_cost": {
     "n_candidates": 12,
     "n_examples": 1,
-    "wall_time_s": 0.59
+    "wall_time_s": 0.36
   },
   "metadata": {
-    "experiment_id": "P0_mech_20261011_greedy_ablation_0",
+    "experiment_id": "P0_mech_20261213_greedy_ablation_0",
     "seed": 42,
     "model": "ToyTransformer_3L4H_d64",
     "known_causal_components": [

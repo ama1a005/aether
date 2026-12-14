@@ -1,0 +1,14 @@
+{
+  "generated_figures": {
+    "repair_recovery_by_cohort.png": "8d1b3e2894f5d0642fcc5867ee7826e62e90d874a69f4e56570e942384b1ba8a",
+    "repair_recovery_by_cohort.svg": "55907129f4f881f0b773d4568f9ffc7c5a1d7da464c12111c06bbdf5632289f8",
+    "search_faithfulness_and_cost.png": "dd5a8b38159975a331fc2f7439ce267d82c55d921685fcf40d34e987ba73e190",
+    "search_faithfulness_and_cost.svg": "fe7cc5feda391a2700d81355be1f9b7ed1bb1bc570572ace0c44b564610efce5"
+  },
+  "note": "All plotted values are read from retained artifacts; no values are manually entered.",
+  "schema_version": "aether.report-figures.v1",
+  "source_artifacts": {
+    "causal_core_report/causal_core_report.json": "238c24a90ea1609dc03f0aed8415026ca8b099aabb29a9a3e5d35b6be25d6ead",
+    "search_comparison/search_results.json": "35755c70e636995c8d16d2d664d14fa7e0252a19963c9095ffcc1e9c66f104ad"
+  }
+}

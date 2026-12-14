@@ -56,6 +56,14 @@ Thumbs.db
 
 # Jupyter (avoid notebook outputs in git)
 *.ipynb_checkpoints/
+notebooks/Results/
+
+# Local agent worktrees, submission copies, downloads, and verification staging
+.worktrees/
+.submission/
+.tmp/
+TEMP_CHECK/
+results-staging/
 
 # Large result files (check in only manifests/CSVs, not raw tensors)
 results/raw/*.pt
